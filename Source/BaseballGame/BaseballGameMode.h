@@ -37,7 +37,7 @@ class BASEBALLGAME_API ABaseballGameMode : public AGameModeBase
 public:
 	virtual void BeginPlay() override;
 	virtual void OnPostLogin(AController* NewPlayer) override;
-	virtual void Logout(AController* Exiting) override;;
+	virtual void Logout(AController* Exiting) override;
 	
 	//정답 생성
 	FString GenerateAnswer();

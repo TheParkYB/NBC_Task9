@@ -161,9 +161,9 @@ void ABaseballGameMode::PrintChatMessageString(ABaseballPlayerController* Baseba
 			{
 				FString CombinedMessage = GuessCountInfo(BaseballPlayerController) + TEXT(" : ")  + ChatMessage + TEXT(" -> ") + JudgeResultString;
 				PlayerController->ClientRPCPrintChatMessageString(CombinedMessage);
-				JudgeGame(BaseballPlayerController, JudgeInfo.StrikeCount);
 			}
 		}
+		JudgeGame(BaseballPlayerController, JudgeInfo.StrikeCount);
 	}
 	else//아니면 그냥 채팅으로 인식하고 전달
 	{
